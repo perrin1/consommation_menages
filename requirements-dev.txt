@@ -1,0 +1,9 @@
+-r requirements.txt
+
+# Outils de développement
+jupyter==1.1.1
+notebook==7.6.5
+nbformat==5.11.1
+nbconvert==7.17.2
+pytest==9.2.0
+ruff==0.17.6

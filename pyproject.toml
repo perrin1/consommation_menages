@@ -1,0 +1,23 @@
+[project]
+name = "consommation-menages"
+version = "0.1.0"
+description = "Estimation de consommation : haute cardinalite, encodage sans fuite, audit d'equite"
+requires-python = ">=3.13"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*" = ["E402", "N812"]
+"app/*" = ["E402", "N812"]
+"tests/*" = ["N812", "RUF007"]
+"notebooks/*" = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
